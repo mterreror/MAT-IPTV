@@ -4,8 +4,13 @@ Reproductor IPTV para **Android TV**, **móviles/tabletas Android** y **Windows*
 
 ## Descarga Android
 
-- **Última versión (v1.0.16):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
+- **Última versión (v1.0.17):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
 - **Todas las versiones:** [Releases](https://github.com/mterreror/MAT-IPTV/releases)
+
+## Novedades v1.0.17
+
+- Android TV: las listas funcionan como menú lateral. Al pulsar Enter/OK sobre una lista se abre a la derecha un panel con todos sus canales, buscador y categorías; con arriba/abajo se hace scroll y se seleccionan canales.
+- Izquierda, Atrás o subir hasta el buscador cierran el panel y vuelven a «Mis listas».
 
 ## Novedades v1.0.16
 

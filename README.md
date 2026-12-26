@@ -4,8 +4,12 @@ Reproductor IPTV para **Android TV**, **móviles/tabletas Android** y **Windows*
 
 ## Descarga Android
 
-- **Última versión (v1.0.17):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
+- **Última versión (v1.0.18):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
 - **Todas las versiones:** [Releases](https://github.com/mterreror/MAT-IPTV/releases)
+
+## Novedades v1.0.18
+
+- Android TV: oculto el control de volumen en pantalla (el volumen se maneja desde el TV/mando), para poder navegar a la derecha hasta Favorito y Pantalla completa sin quedar atrapado en el volumen.
 
 ## Novedades v1.0.17
 

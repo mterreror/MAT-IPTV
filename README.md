@@ -4,8 +4,14 @@ Reproductor IPTV para **Android TV**, **móviles/tabletas Android** y **Windows*
 
 ## Descarga Android
 
-- **Última versión (v1.0.19):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
+- **Última versión (v1.0.20):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
 - **Todas las versiones:** [Releases](https://github.com/mterreror/MAT-IPTV/releases)
+
+> **Aviso de Android:** al instalar el APK puede aparecer «archivo no seguro» o «fuente desconocida». Es normal porque no viene de Google Play: pulsa «Más información > Instalar de todos modos» y, si lo pide, activa «Permitir desde esta fuente» / «Instalar apps desconocidas» para el navegador, Downloader o el explorador de archivos. En Android TV: Ajustes > Seguridad y restricciones > Instalar apps desconocidas.
+
+## Novedades v1.0.20
+
+- **Móvil y tableta Android:** en modo cine los controles de pantalla se ocultan solos a los 8 s (igual que en TV); toca el vídeo para mostrarlos de nuevo. Cualquier toque en los controles reinicia el temporizador.
 
 ## Novedades v1.0.19
 
@@ -25,13 +31,3 @@ Reproductor IPTV para **Android TV**, **móviles/tabletas Android** y **Windows*
 
 - Android TV: navegación completa entre las listas de «Mis listas» con las flechas del mando (arriba/abajo).
 - El buscador en TV ya no abre el teclado automáticamente al enfocarlo; solo se activa al pulsar Enter.
-
-## Novedades v1.0.15
-
-- Corregida la navegación con el mando en Android TV: desde el buscador o el selector de categorías se puede volver arriba a «Mis listas» para cambiar de lista.
-
-## Novedades v1.0.14
-
-- Configuración muestra las listas y la papelera de listas eliminadas, con confirmación antes de borrar y opción de recuperarlas.
-- Aviso semanal de nueva versión en Android mediante campanita con descarga directa del APK.
-- Añadido Teleantillas Canal 10 (antiguo Canal 2) a la lista incluida de República Dominicana (295 canales en total).

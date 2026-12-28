@@ -18,6 +18,7 @@ Reproductor IPTV para **Android TV**, **móviles/tabletas Android** y **Windows*
 - **Actualización dentro de la app:** al pulsar la campanita de nueva versión se abre un diálogo de confirmación; al aceptar se descarga el APK dentro de la app con barra de progreso, se abre el instalador (pide permitir instalar apps desconocidas si hace falta), se borra el archivo descargado al terminar o cancelar y al reabrir la nueva versión se muestra «Actualizada a la versión X.X.X».
 - En Android TV y móvil el diálogo es navegable con el mando (D-pad) y el botón Atrás lo cierra.
 - APK recompilado con la versión 1.0.21 (código 22).
+
 ## Novedades v1.0.20
 
 - **Móvil y tableta Android:** en modo cine los controles de pantalla se ocultan solos a los 8 s (igual que en TV); toca el vídeo para mostrarlos de nuevo. Cualquier toque en los controles reinicia el temporizador.

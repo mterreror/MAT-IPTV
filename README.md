@@ -4,10 +4,15 @@ Reproductor IPTV para **Android TV**, **móviles/tabletas Android** y **Windows*
 
 ## Descarga Android
 
-- **Última versión (v1.0.23):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
+- **Última versión (v1.0.24):** [MAT-IPTV.apk](https://github.com/mterreror/MAT-IPTV/releases/latest/download/MAT-IPTV.apk)
 - **Todas las versiones:** [Releases](https://github.com/mterreror/MAT-IPTV/releases)
 
 > **Aviso de Android:** al instalar el APK puede aparecer «archivo no seguro» o «fuente desconocida». Es normal porque no viene de Google Play: pulsa «Más información > Instalar de todos modos» y, si lo pide, activa «Permitir desde esta fuente» / «Instalar apps desconocidas» para el navegador, Downloader o el explorador de archivos. En Android TV: Ajustes > Seguridad y restricciones > Instalar apps desconocidas.
+
+## Novedades v1.0.24
+
+- Corregido: el aviso de actualización seguía apareciendo después de actualizar.
+- APK recompilado con la versión 1.0.24 (código 25).
 
 ## Novedades v1.0.23
 
